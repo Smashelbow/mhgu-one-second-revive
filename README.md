@@ -1,4 +1,4 @@
-# one-second-revive
+# MHGU one-second-revive
 
 MHGU（Monster Hunter Generations Ultimate）Android 版 Recomp 的 Forge 插件：
 把死亡倒地等待缩短为约 **1 秒**，并跳过猫车后的等待和起身动作，让猎人在猫车后**直接以站立姿态出现在营地、立刻可以自由行动**。
@@ -24,7 +24,7 @@ MHGU（Monster Hunter Generations Ultimate）Android 版 Recomp 的 Forge 插件
 
 ## 安装
 
-1. 从 [Releases](https://github.com/Smashelbow/one-second-revive/releases/latest) 下载 `one-second-revive.zip`。
+1. 从 [Releases](https://github.com/Smashelbow/mhgu-one-second-revive/releases/latest) 下载 `mhgu-one-second-revive.zip`。
 2. 通过 mod 管理器导入，或解压到游戏使用的 `mods` 目录。最终路径应为：
 
    ```
@@ -132,7 +132,7 @@ python test_emulation.py
 ## 文件
 
 ```text
-one-second-revive/
+mhgu-one-second-revive/
 ├─ README.md
 ├─ build.py                        构建脚本（ELF → NRO）
 ├─ test_emulation.py               离线 Unicorn 模拟测试
@@ -157,7 +157,7 @@ one-second-revive/
 
 ## English
 
-**one-second-revive** — a Forge 2.0.0 plugin for the Android MHGU Recomp (Monster Hunter Generations Ultimate 1.4.0).
+**MHGU one-second-revive** — a Forge 2.0.0 plugin for the Android MHGU Recomp (Monster Hunter Generations Ultimate 1.4.0).
 It clamps the faint timer from 600 frames to 60 frames (~1 second), and after the original cart respawn returns it sets the standing action `0x0001:0x0000` and clears the wake timer (`player+0x2B40`) and input hold (`player+0x1464`). Cart count, rewards, HP restoration and quest rules are left to the game's original code.
 
 Tested on Android by the user for both stages. No game files are included. Build with `python build.py` (Zig 0.17.1 or arm-none-eabi-gcc) and test with `python test_emulation.py` after installing `requirements-dev.txt`.
