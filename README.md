@@ -24,7 +24,7 @@ MHGU（Monster Hunter Generations Ultimate）Android 版 Recomp 的 Forge 插件
 
 ## 安装
 
-1. 从 [Releases](../../releases/latest) 下载 `one-second-revive.zip`。
+1. 从 [Releases](https://github.com/Smashelbow/one-second-revive/releases/latest) 下载 `one-second-revive.zip`。
 2. 通过 mod 管理器导入，或解压到游戏使用的 `mods` 目录。最终路径应为：
 
    ```
